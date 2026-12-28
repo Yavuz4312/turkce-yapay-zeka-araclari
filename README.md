@@ -7,14 +7,14 @@ Bu depo ürünleri onaylamak veya sıralamak için değil; keşfetme ve karşıl
 ## İçindekiler
 
 - [Sohbet ve Metin Üretimi](#sohbet-ve-metin-uretimi)
-- [Çeviri ve Dilbilimi](#ceviri-ve-dilbilimi)
-- [Ses ve Konuşma](#ses-ve-konisma)
-- [Görsel ve Tasarım](#gorsel-ve-tasarim)
+- [Çeviri ve Dilbilimi](#çeviri-ve-dilbilimi)
+- [Ses ve Konuşma](#ses-ve-konuşma)
+- [Görsel ve Tasarım](#görsel-ve-tasarım)
 - [Video ve Sunum](#video-ve-sunum)
-- [Kodlama ve Geliştirici Araçları](#kodlama-ve-gelistirici-araclari)
-- [Araştırma ve Veri](#arastirma-ve-veri)
+- [Kodlama ve Geliştirici Araçları](#kodlama-ve-geliştirici-aracları)
+- [Araştırma ve Veri](#araştırma-ve-veri)
 - [Yerel Modeller](#yerel-modeller)
-- [Nasıl Katkı Sağlanır](#nasil-katki-saglanir)
+- [Nasıl Katkı Sağlanır](#nasıl-katkı-sağlanır)
 
 ## Sohbet ve Metin Üretimi
 
